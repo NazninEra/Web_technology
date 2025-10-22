@@ -1,0 +1,95 @@
+/* General Body */
+body {
+  font-family: 'Times New Roman', serif;
+  background-color: #f9f9f9;
+  color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+/* CV Container */
+.cv-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 40px 50px;
+  border: 1px solid #ccc;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* Header Layout */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #333;
+  padding-bottom: 20px;
+}
+
+.header-left {
+  flex: 2;
+}
+
+.header-right {
+  flex: 1;
+  text-align: right;
+}
+
+header h1 {
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+header img {
+  width: 160px;
+  height: 190px;
+  border: 1px solid #444;
+  object-fit: cover;
+}
+
+/* Text Styling */
+p {
+  margin: 4px 0;
+  font-size: 16px;
+}
+
+/* Section Title */
+.education h2 {
+  margin-top: 30px;
+  text-decoration: underline;
+  font-size: 22px;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table, th, td {
+  border: 1px solid #999;
+}
+
+th, td {
+  padding: 8px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+/* Print Friendly */
+@media print {
+  body {
+    background: none;
+  }
+  .cv-container {
+    box-shadow: none;
+    border: none;
+  }
+}
